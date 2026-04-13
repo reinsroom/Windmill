@@ -1,0 +1,50 @@
+{
+  "maps": {
+    "map_4": {
+      "6_FULLBODY_Oliver": {
+        "x": 709.1939555555562,
+        "y": 316.95284444444445,
+        "animation": "fadeIn",
+        "frames": 150
+      },
+      "5_FULLBODY_Lariette": {
+        "x": 328.20625679012346,
+        "y": 335.1777333333338,
+        "animation": "fadeIn",
+        "frames": 150
+      },
+      "4_FULLBODY_Chadwick": {
+        "x": 138.17465679012358,
+        "y": 328.34062222222224,
+        "animation": "fadeIn",
+        "frames": 150
+      },
+      "3_FULLBODY_Jenni": {
+        "x": 516.6038222222222,
+        "y": 342.2260888888892,
+        "animation": "fadeIn",
+        "frames": 150
+      },
+      "2_Select": {
+        "x": 483.2899999999999,
+        "y": 437,
+        "outAnimation": "moveTop",
+        "outFrames": 30,
+        "animation": "fadeIn",
+        "frames": 150
+      },
+      "8_overlay": {
+        "x": 266,
+        "y": 814
+      },
+      "7_overlay": {
+        "x": 0,
+        "y": 0
+      },
+      "1_WINDMILL": {
+        "x": 404,
+        "y": 311.5428444444444
+      }
+    }
+  }
+}
